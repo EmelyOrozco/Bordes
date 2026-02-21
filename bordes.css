@@ -1,0 +1,26 @@
+.borde1 {
+    width: 10%;
+    border-top: 8px solid red;
+    border-bottom: 8px solid green;
+    border-left: 8px solid black;
+    border-right: 8px solid blue;
+    background: linear-gradient(to right, #1f1fff, #e0e0e0);
+    border-radius: 5px;
+}
+
+body{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.borde2{
+    width: 12%;
+    border: 8px solid;
+    border-image: linear-gradient(to right, #b81fff, #09a6f5) 1;
+    background: black;
+    border-radius: 5px;
+    color: white;
+    padding: 10px;
+}
